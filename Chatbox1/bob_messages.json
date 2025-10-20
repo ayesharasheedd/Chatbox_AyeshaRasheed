@@ -1,0 +1,18 @@
+[
+    {
+        "ciphertext": "f934edb000260d2c22323a8a383cb12e69e34d2cd4a9e17499d1",
+        "plaintext": "Hello bob!"
+    },
+    {
+        "ciphertext": "bb451807d79d4d9ac5f417aef2479ea21bb696a77fafe9f41b20a6bf",
+        "plaintext": "How are you?"
+    },
+    {
+        "ciphertext": "9ef75fdb697f9d8d99f5dcf5750e556221d31f291259a8ac04b1adb4c90d86ac2bf1a6940d3079a76231ade8e1f36aa3ccc28666df9cd2e471",
+        "plaintext": "I am doing great, hope the same with you."
+    },
+    {
+        "ciphertext": "0515680bc2fe62b8476eb2ce73a36e94add23883509826b36cc48680fd4d042c189a9861249017d5d7f52be3",
+        "plaintext": "Have a great day ahead, bye."
+    }
+]
